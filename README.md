@@ -1,4 +1,4 @@
-# StoreTrack – FastAPI Learning Project
+# StoreTrack – FastAPI Project
 
 StoreTrack is a full-stack learning project developed to gain hands-on experience
 with modern backend and frontend technologies. The project demonstrates how a
